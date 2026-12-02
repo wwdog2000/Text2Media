@@ -20,3 +20,13 @@ output/*
 
 .DS_Store
 !.env.example
+
+# Local voice profiles and private recordings
+profile.json
+profile.json.bak*
+reference.wav
+reference_en.wav
+reference.txt
+reference_en.txt
+voice_profiles/
+tools/voxcpm_server_before_speedtest.py

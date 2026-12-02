@@ -19,3 +19,20 @@ ALIYUN_BASE_URL = os.getenv(
     "https://dashscope-intl.aliyuncs.com/api/v1"
 ).rstrip("/")
 FONT_PATH = os.getenv("TEXT2MEDIA_FONT", "")
+
+
+# ============================================================
+# VoxCPM Local TTS
+# ============================================================
+
+VOXCPM_SERVICE_URL = os.getenv(
+    "VOXCPM_SERVICE_URL",
+    "http://127.0.0.1:8765"
+).rstrip("/")
+
+VOXCPM_PROFILES_DIR = Path(
+    os.getenv(
+        "VOXCPM_PROFILES_DIR",
+        str(Path.home() / "Desktop" / "voice_profiles")
+    )
+).expanduser()
